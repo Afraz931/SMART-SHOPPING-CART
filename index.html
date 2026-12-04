@@ -25,7 +25,7 @@
     @keyframes asteroid-drift{0%{translate:0 0;rotate:0deg}100%{translate:-145vw 22vh;rotate:520deg}}
     @media(prefers-reduced-motion:reduce){body.space-theme:before,.asteroid{animation:none!important}.asteroid-field{opacity:.35}}
     .wrap{position:relative;z-index:1}.topbar{background:#080d20e8;border-color:#354777}.logo{border-color:#6955a4;background:linear-gradient(145deg,#342454,#132c52);box-shadow:0 0 26px #7c69ff44}.nav button,.btn{background:#101832;border-color:#334573}.nav button.active,.btn.primary{background:linear-gradient(120deg,#6bdcff,#c5a8ff);color:#090c1b}.btn.secondary{background:#172344;color:#d3c4ff}.btn.quiet{background:#10162b;color:#b6c1de}.card,.panel,.product{background:linear-gradient(155deg,#111a33,#090e1d);border-color:#2c3b68}.category{color:#aab6d5}.price,.total-row.grand,.subhead{color:#d3c1ff}.eyebrow,.bubble small{color:#87ddff}.badge{border-color:#4f5791;color:#d5c8ff}.notice{color:#d2eaff;background:#101a35;border-color:#364775}.chat{background:#070c1b;border-color:#303e69}.bubble.ai{background:#131d39;border-color:#344577}.bubble.user{background:#13293a;border-color:#2d5878}.field,select.field{background:#080e20;border-color:#364877}.field:focus{border-color:#88ddff;box-shadow:0 0 0 3px #88ddff22}.chip{border-color:#394d7a;background:#111b34;color:#d4c9ff}.vault-item{background:#0c1226;border-color:#2c3b68}.modal-backdrop{background:#02040dda}.modal{background:#0b1022;border-color:#4b5590}.receipt{background:#0a1022;border-color:#91a9ff}.receipt-line{border-color:#303e69}.toast{background:#151c38;color:#d7ccff;border-color:#7582ca}.footer{color:#9ba9cc}
-    .category-filters{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px}.category-filters .chip.active{background:linear-gradient(120deg,#6bdcff,#c5a8ff);color:#090c1b;border-color:transparent;font-weight:850}.category-intro{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:8px}
+    .category-intro{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:8px}
     .topbar{padding:10px 14px;border-radius:16px}.brand-title{font-size:17px}.brand-sub{font-size:10px}.nav button{padding:8px 12px;font-size:12px}
     .space-subnav{display:flex;align-items:center;gap:7px;overflow:auto;margin-top:8px;padding:8px 10px;border:1px solid #28365f;border-radius:13px;background:#090d1ee8;scrollbar-width:thin}.subnav-label{color:#9ba9cc;font:800 9px ui-monospace,monospace;letter-spacing:.12em;white-space:nowrap;margin-right:3px}.department-nav{display:flex;gap:6px}.department-link{white-space:nowrap;border:1px solid #27365d;background:#10162a;color:#d2dafa;border-radius:999px;padding:6px 10px;font-size:10px;font-weight:750}.department-link:hover,.department-link.active{border-color:#71ddff;background:#182745;color:#a9ebff}
     .space-hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(300px,.8fr);align-items:center;gap:24px;padding:clamp(22px,4vw,42px);min-height:300px;border:1px solid #344875;border-radius:26px;background:radial-gradient(ellipse at 78% 5%,#43529933,transparent 42%),linear-gradient(130deg,#10182bfa,#0a1020f2);box-shadow:0 18px 70px #0007;position:relative;overflow:hidden}
@@ -83,17 +83,6 @@
           <section>
             <div class="category-intro"><h2 class="section-title" style="margin:0">Shop the collection</h2><span id="product-count" class="small" aria-live="polite"></span></div>
             <input id="product-search" class="field" type="search" placeholder="Search products or departments…" aria-label="Search products" style="margin-bottom:10px" />
-            <div id="category-filters" class="category-filters" aria-label="Shop categories">
-              <button class="chip active" type="button" data-category="All">All products</button>
-              <button class="chip" type="button" data-category="Stationery">✏️ Stationery</button>
-              <button class="chip" type="button" data-category="Groceries">🥑 Groceries</button>
-              <button class="chip" type="button" data-category="Home">🪴 Home</button>
-              <button class="chip" type="button" data-category="Fitness">🏋️ Fitness</button>
-              <button class="chip" type="button" data-category="Electronics">🎧 Electronics</button>
-              <button class="chip" type="button" data-category="Fashion">🎒 Fashion</button>
-              <button class="chip" type="button" data-category="Beauty">🧴 Beauty</button>
-              <button class="chip" type="button" data-category="Gaming">🎮 Gaming</button>
-            </div>
             <div id="product-grid" class="product-grid"></div>
           </section>
           <aside class="panel cart-panel" aria-label="Your cart">
